@@ -77,14 +77,13 @@ This mini activity is designed for a fresh setup, even if you have no project fi
    - macOS/Linux: `date`
 4. Ask `@terminal`:
    `@terminal Explain the last command output in simple words.`
-5. Try `@workspace` with this prompt:
-   `@workspace I'm starting a new project. What steps should I take first?`
+
 
 ### What to Notice
 
 - `@vscode` explains IDE usage and shortcuts.
 - `@terminal` explains commands and terminal output.
-- `@workspace` focuses on project/workspace context.
+
 
 ### Data Flow 
 

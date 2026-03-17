@@ -1,7 +1,7 @@
 # Exercise 00.2 — Chat Participants Workshop Demo
 
 **Duration**: 5 minutes  
-**Copilot Feature**: Copilot Chat participants (`@workspace`, `@vscode`, `@terminal`, `@github`)  
+**Copilot Feature**: Copilot Chat participants ( `@vscode`, `@terminal`, `@github`)  
 **Goal**: Build on Exercise 00.1 by practicing requirement-focused prompts with chat participants, chat variables, and slash commands.
 
 ---
@@ -10,7 +10,6 @@
 
 **Chat participants** help you route a question to the right context so answers are faster and more accurate.
 
-- `@workspace` uses your project files and selections.
 - `@vscode` explains editor actions and commands.
 - `@terminal` explains command output and shell usage.
 - `@github` helps with issues, pull requests, and collaboration workflows.
@@ -19,7 +18,7 @@
 
 ## What You Will Learn
 
-1. How to understand `requirement.md` using `@workspace` with `#file:` and `#selection`.
+1. How to understand `requirement.md` using `#file:` and `#selection`.
 2. How to move from simple explanation to structured requirement extraction.
 3. How chat variables and slash commands speed up and focus responses.
 
@@ -30,77 +29,92 @@
 3. Keep Ask mode for all prompts in this exercise.
 4. Run Step 1, Step 2, Step 3, then the Add-On prompts in order.
 
-### Step 1 — `@workspace` for requirement understanding (file-grounded)
+### Step 1 — `#file` for requirement understanding (file-grounded)
 
 Prompt:
 
 ```
-@workspace Read #file:requirement.md and explain the problem statement in simple language for a beginner.
+Read #file:requirement.md and explain the problem statement in simple language for a beginner.
 ```
 
-### Step 2 — `@workspace` extract functional requirements
-
-Prompt:
-
-```
-@workspace Read #file:requirement.md and list all functional requirements as numbered points.
-```
-
-Expected outcome: A complete and structured requirement list grounded in `requirement.md`.
-
-
-### Step 3 — `@github` for GitHub workflow guidance
+### Step 2 — `@github` for GitHub workflow guidance
 
 Prompt:
 
 ```
 @github Explain issues, pull requests, and when to use each in a workshop project.
 ```
-
 ---
 
 ## Add-On: Chat Variables
 
-Use chat variables to control context without copy-pasting.
+Chat variables pin specific context into your prompt — no copy-pasting required. Here is the full reference:
+
+| Variable | Scope | Best used for |
+|---|---|---|
+| `#file:` | One file | Grounding answers in a specific document |
+| `#selection` | Highlighted text | Focused questions on a code or text snippet |
+| `#codebase` | All indexed files | Cross-file search and summaries |
+| `#sym` | A named symbol | Explaining or refactoring a function/class/variable |
+
+---
 
 ### Step A — `#file:` variable
+
+Pin Copilot to a single file.
 
 Prompt:
 
 ```
-@workspace From #file:requirement.md, create a table with columns: Requirement, Priority, Reason.
+From #file:requirement.md, create a table with columns: Requirement, Priority, Reason.
 ```
 
 ### Step B — `#selection` variable
+
+Ask about only the text you have highlighted.
 
 1. Open `requirement.md` and select only the "Functional Requirements" section.
 2. In chat, enter this prompt:
 
 ```
-@workspace Summarize #selection in 6 short bullets for product stakeholders.
+Summarize #selection in 6 short bullets for product stakeholders.
 ```
+---
 
-## Add-On: Slash Commands 
+## Add-On: Slash Commands
 
-Slash commands can vary slightly by VS Code version and Copilot release.
+Slash commands trigger a specific Copilot action. Type `/` in chat to open the command picker.
+
+| Command | What it does |
+|---|---|
+| `/explain` | Explains selected code or a file in plain language |
+| `/fix` | Suggests a fix for a bug or error in the selection |
+| `/tests` | Generates unit tests for the selected code |
+| `/doc` | Generates a documentation comment for a function or class |
+
+---
 
 ### Step 1 — discover available commands
 
 1. Open Copilot Chat.
-2. Type `/` and wait for the command picker.
-3. Select an available command such as `explain`.
+2. Type `/` and wait for the command picker to appear.
+3. Browse the list — available commands depend on your VS Code and Copilot version.
 
-### Step 2 — run with requirement context
+### Step 2 — `/explain` with a file
+
+Explain a whole file without opening it:
 
 ```
 /explain #file:requirement.md
 ```
+
 ---
 
 ## Key Takeaways
 
-- Use `#file:requirement.md` and `#selection` to control context precisely.
-- Use slash commands from `/` picker for quick workflows.
+- Use `#file:`, `#selection`, `#codebase`, `#sym`, and `#editor` to control exactly what Copilot reads.
+- `#codebase` is broad (all files); `#file:` is precise (one file); `#selection` is surgical (highlighted text only).
+- Slash commands (`/explain`, `/fix`, `/tests`, `/doc`) trigger specific Copilot actions — no long prompts needed.
 - Build prompts progressively: explain first, then extract, then structure.
 
 ---
