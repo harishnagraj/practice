@@ -107,7 +107,6 @@ Explain a whole file without opening it:
 ```
 /explain #file:requirement.md
 ```
-
 ---
 
 ## Key Takeaways

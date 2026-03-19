@@ -1,7 +1,7 @@
 # E2E SDLC with GitHub Copilot — Workshop
 
 > **Audience**: Developers, Tech Leads, Architects  
-> **Total Duration**: ~50 min mandatory + ~30 min optional (see two-track map below)  
+> **Total Duration**: ~55 min mandatory + ~30 min optional (see two-track map below)  
 > **Pre-requisites**: VS Code with GitHub Copilot Chat extension, Node/Python/Java runtime, Git CLI, GitHub Copilot access, GitHub MCP, Mermaid extension for VS code.
 
 ---
@@ -45,7 +45,7 @@ Participants should have the following set up before starting the workshop:
 
 ---
 
-### 🔵 Mandatory Track (~50 minutes)
+### 🔵 Mandatory Track (~55 minutes)
 
 These exercises form the core SDLC journey. Each builds directly on the previous one and introduces a distinct GitHub Copilot feature.
 
@@ -62,8 +62,9 @@ These exercises form the core SDLC journey. Each builds directly on the previous
 | 13 | [Unit & Functional Tests](workshop/exercise-13-testing.md) | Local Agent + Prompt File | 5 min |
 | 14 | [Security Review](workshop/exercise-14-security.md) | Security Prompt File | 4 min |
 | 15 | [Build & Debug](workshop/exercise-15-build-debug.md) | Local Agent + Terminal | 5 min |
+| 17 | [Design & Scaffold the UI](workshop/exercise-17-ui-design.md) | Local Agent — UI Scaffolding | 5 min |
 
-> **Why these 11?** They cover every key Copilot feature — Custom Agents → Prompt Files → Plan Mode → Local Agent → Testing → Security — mirroring a real SDLC from requirements to a running, tested application.
+> **Why these 12?** They cover every key Copilot feature — Custom Agents → Prompt Files → Plan Mode → Local Agent → Testing → Security → UI Scaffolding — mirroring a real end-to-end SDLC from requirements to a running, full-stack application.
 
 ---
 
@@ -109,6 +110,7 @@ SDLC2/
 │       └── security-review.prompt.md      ← Created in Exercise 14
 ├── .github/skills/context-map/     ← Created in Exercise 11
 ├── src/                            ← API code created in Exercise 09+
+├── ui/                             ← Frontend scaffolded in Exercise 17
 ├── tests/                          ← Tests created in Exercise 13
 ├── db/                             ← SQL scripts created in Exercise 12
 └── infra/                          ← IaC scripts created in Exercise 16
@@ -128,6 +130,7 @@ SDLC2/
 | **Instructions** | Always-on context injected into every Copilot conversation |
 | **Skills** | On-demand workflow bundles loaded from `SKILL.md` |
 | **GitHub MCP** | Model Context Protocol server for GitHub integration |
+| **UI Scaffolding** | Generating full-stack frontend components from FRD use cases and live API routes |
 
 ---
 
