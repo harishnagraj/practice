@@ -1,4 +1,4 @@
-# Exercise 15 — Build & Debug with the Local Agent
+# Exercise 016 — Build & Debug with the Local Agent
 
 **Duration**: 5 minutes  
 **Copilot Feature**: Local Agent + Terminal Tool  
@@ -149,4 +149,4 @@ Tell me which is wrong — the test or the implementation — before making any 
 
 ---
 
-**Next**: [Exercise 17 — Design & Scaffold the UI](exercise-17-ui-design.md)
+**Next**: [Exercise 021 — IaC & CI/CD (Optional)](exercise-021-iac-cicd.md)

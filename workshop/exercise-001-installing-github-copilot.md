@@ -1,4 +1,4 @@
-# Exercise 00.1 — Installing Your IDE & GitHub Copilot
+# Exercise 001 — Installing Your IDE & GitHub Copilot
 
 **Duration**: 5 minutes  
 **Copilot Feature**: GitHub Copilot Setup & Chat Participants Overview  
@@ -92,7 +92,7 @@ This mini activity is designed for a fresh setup, even if you have no project fi
 3. Copilot processes based on that participant's specialty.
 4. The response appears in chat.
 
-> In Exercise 01, you will create custom agents that behave like specialized participants.
+> In Exercise 005, you will create custom agents that behave like specialized participants.
 
 ---
 
@@ -102,4 +102,4 @@ This mini activity is designed for a fresh setup, even if you have no project fi
 
 ---
 
-**Next**: [Exercise 00.2 — Working with GitHub Copilot: Chat Participants](exercise-00-2-chat-participants.md)
+**Next**: [Exercise 002 — Working with GitHub Copilot: Chat Participants](exercise-002-chat-participants.md)

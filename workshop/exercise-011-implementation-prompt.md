@@ -1,4 +1,4 @@
-# Exercise 07 — Create an Implementation Prompt File
+# Exercise 011 — Create an Implementation Prompt File
 
 **Duration**: 3 minutes  
 **Copilot Feature**: Prompt Files (`.prompt.md`)  
@@ -67,7 +67,7 @@ When invoked, it should:
 Format: phases as H2 headers, tasks as a table with columns: ID | Task | Effort | FRD Ref | Parallel? | Background Agent?
 ```
 
-> Replace `[YOUR STACK]` with your choice from Exercise 05.
+> Replace `[YOUR STACK]` with your choice from Exercise 009.
 
 ---
 
@@ -98,6 +98,6 @@ Notice the difference between:
 
 ---
 
-**Next**: [Exercise 09 — Build APIs with Local Agent](exercise-09-api-local-agent.md)
+**Next**: [Exercise 012 — Build APIs with Local Agent](exercise-012-api-local-agent.md)
 
-> 🟡 **Optional stop available**: If your GitHub repository and Personal Access Token are configured, try [Exercise 08 — Create GitHub Issues via MCP](exercise-08-github-issues.md) before continuing to Exercise 09.
+> 🟡 **Optional stop available**: If your GitHub repository and Personal Access Token are configured, try [Exercise 017 — Create GitHub Issues via MCP](exercise-017-github-issues.md) before continuing to Exercise 012.

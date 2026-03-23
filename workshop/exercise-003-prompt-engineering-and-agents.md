@@ -1,4 +1,4 @@
-# Exercise 00.3 — Prompt Engineering Workshop
+# Exercise 003 — Prompt Engineering Workshop
 
 **Duration**: 5 minutes | **Goal**: Learn the four pillars of strong prompts.
 
@@ -101,9 +101,6 @@ You are a DevOps Engineer. Compare REST vs GraphQL.
 Output: markdown table, columns: Feature | REST | GraphQL | Best for. Keep 2-3 words per cell.
 ```
 
----
-
-**Next**: [Exercise 00.4 — Agents, Skills, Instructions, and Prompts](execrise-00-4-instructions-agent-skills.md)
 
 ---
 
@@ -115,5 +112,9 @@ Output: markdown table, columns: Feature | REST | GraphQL | Best for. Keep 2-3 w
 - Weak prompts skip one or more pillars.
 
 ---
+
+---
+
+**Next**: [Exercise 004 — Agents, Skills, Instructions, and Prompts](exercise-004-instructions-agent-skills.md)
 
 

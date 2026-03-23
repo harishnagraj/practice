@@ -1,4 +1,4 @@
-# Exercise 10 — Assign an Independent Task to the Background Agent
+# Exercise 018 — Assign an Independent Task to the Background Agent
 
 **Duration**: 3 minutes  
 **Copilot Feature**: Background Agent  
@@ -9,9 +9,9 @@
 > ---
 > 🟡 **OPTIONAL EXERCISE**
 >
-> This exercise is **not required** to complete the mandatory track. The Background Agent runs tasks asynchronously in a sandboxed environment — it is self-contained and does not block any later exercise. Try it after Exercise 09 if time permits.
+> This exercise is **not required** to complete the mandatory track. The Background Agent runs tasks asynchronously in a sandboxed environment — it is self-contained and does not block any later exercise. Try it after Exercise 012 if time permits.
 >
-> **Best after**: Exercise 09 &nbsp;|&nbsp; **Return to mandatory track**: [Exercise 13 — Unit & Functional Tests](exercise-13-testing.md)
+> **Best after**: Exercise 012 &nbsp;|&nbsp; **Return to mandatory track**: [Exercise 016 — Unit & Functional Tests](exercise-014-testing.md)
 > ---
 
 
@@ -89,7 +89,7 @@ Open a pull request with all changes when done.
 ## Step 3 — Continue Working
 
 While the background agent runs:
-- **Continue in your local session** — move to Exercise 11 (Context Map)
+- **Continue in your local session** — move to Exercise 019 (Context Map)
 - The background agent works independently and won't interrupt you
 
 ---
@@ -117,6 +117,6 @@ Merge the PR if it looks correct.
 
 ---
 
-**Next optional**: [Exercise 11 — Context Map Skill](exercise-11-context-map.md)
+**Next optional**: [Exercise 019 — Context Map Skill](exercise-019-context-map.md)
 
-**Return to Mandatory Track →**: [Exercise 13 — Unit & Functional Tests](exercise-13-testing.md)
+**Return to Mandatory Track →**: [Exercise 016 — Unit & Functional Tests](exercise-014-testing.md)

@@ -1,4 +1,4 @@
-# Exercise 17 — Design & Scaffold the Task Management UI
+# Exercise 013 — Design & Scaffold the Task Management UI
 
 | | |
 |---|---|
@@ -12,9 +12,9 @@
 
 Your ITMS API is now running and tested. The final step in this SDLC journey is a UI that the end user actually touches. Rather than designing screens from scratch, Copilot reads the **FRD user stories** and the **running API routes** to scaffold components that are already wired to real endpoints — no guesswork.
 
-This exercise shows how the same document-driven approach you applied to backend code scales directly to frontend work. Every component maps to a `FR-ID` from `doc/frd.md`, and every API call uses the exact routes from `src/routes/` that you verified in Exercise 15.
+This exercise shows how the same document-driven approach you applied to backend code scales directly to frontend work. Every component maps to a `FR-ID` from `doc/frd.md`, and every API call uses the exact routes from `src/routes/` that you verified in Exercise 012.
 
-> **No separate framework decision needed.** The default UI stack is **React + TypeScript + Vite**. If your team chose a different backend language in Exercise 05, the API contract (JSON responses, `/api/v1/` base path) is identical — only the UI scaffold prompt changes slightly. Participants using Python or Java can simply replace `React/Vite` with their preferred framework (Vue, Angular, or plain HTML+Fetch).
+> **No separate framework decision needed.** The default UI stack is **React + TypeScript + Vite**. If your team chose a different backend language in Exercise 009, the API contract (JSON responses, `/api/v1/` base path) is identical — only the UI scaffold prompt changes slightly. Participants using Python or Java can simply replace `React/Vite` with their preferred framework (Vue, Angular, or plain HTML+Fetch).
 
 ---
 
@@ -41,7 +41,7 @@ Requirements:
     - Attaches the { success, data, error, meta } envelope types from copilot-instructions.md
 - Create ui/.env.example:
     VITE_API_BASE_URL=http://localhost:3000/api/v1
-- Add a README note that the API (Exercise 15) must be running before starting the UI
+- Add a README note that the API (Exercise 012) must be running before starting the UI
 
 Do NOT implement any page content yet — scaffolding and API client only.
 ```
@@ -140,7 +140,7 @@ Verify:
 If any step fails, diagnose the error and apply the fix before moving on.
 ```
 
-> **Both servers must be running**: the API on port 3000 (Exercise 15) and the UI dev server on port 5173.
+> **Both servers must be running**: the API on port 3000 (Exercise 012) and the UI dev server on port 5173.
 
 ---
 
@@ -178,4 +178,4 @@ Every component traces back to a `UC-ID` in `doc/frd.md` — the same document t
 
 ---
 
-**Next**: [Exercise 16 — IaC & CI/CD (Optional)](exercise-16-iac-cicd.md)
+**Next**: [Exercise 014 — Unit & Functional Tests](exercise-014-testing.md)

@@ -1,4 +1,4 @@
-# Exercise 03 — Generate the Technical Specification Document
+# Exercise 007 — Generate the Technical Specification Document
 
 **Duration**: 4 minutes  
 **Copilot Feature**: TSD Custom Agent  
@@ -69,4 +69,4 @@ Update the Integration Points section in doc/tsd.md to cover:
 
 ---
 
-**Next**: [Exercise 04 — Generate FRD](exercise-04-frd.md)
+**Next**: [Exercise 008 — Generate FRD](exercise-008-frd.md)

@@ -1,4 +1,4 @@
-# Exercise 04 — Generate the Functional Requirements Document
+# Exercise 008 — Generate the Functional Requirements Document
 
 **Duration**: 4 minutes  
 **Copilot Feature**: FRD Custom Agent  
@@ -42,8 +42,8 @@ You should now have:
 
 ```
 doc/
-├── brd.md    ← Business requirements (from Exercise 02)
-├── tsd.md    ← Technical architecture (from Exercise 03)
+├── brd.md    ← Business requirements (from Exercise 006)
+├── tsd.md    ← Technical architecture (from Exercise 007)
 └── frd.md    ← Functional requirements + user stories (this exercise)
 ```
 
@@ -57,4 +57,4 @@ These three documents form the **specification foundation** for all remaining ex
 
 ---
 
-**Next**: [Exercise 05 — Create Custom Instructions](exercise-05-custom-instructions.md)
+**Next**: [Exercise 009 — Create Custom Instructions](exercise-009-custom-instructions.md)

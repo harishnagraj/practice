@@ -1,4 +1,4 @@
-# Exercise 06 — Plan Mode: Generate Implementation Plan
+# Exercise 010 — Plan Mode: Generate Implementation Plan
 
 **Duration**: 4 minutes  
 **Copilot Feature**: Plan Mode (Copilot Edits)  
@@ -97,4 +97,4 @@ Open `doc/implementation-plan.md` and confirm:
 
 ---
 
-**Next**: [Exercise 07 — Create Implementation Prompt File](exercise-07-implementation-prompt.md)
+**Next**: [Exercise 011 — Create Implementation Prompt File](exercise-011-implementation-prompt.md)

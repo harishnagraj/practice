@@ -1,4 +1,4 @@
-# Exercise 16 — Infrastructure as Code & CI/CD Pipelines
+# Exercise 021 — Infrastructure as Code & CI/CD Pipelines
 
 **Duration**: 5 minutes  
 **Copilot Feature**: DevOps Custom Agent + Prompt Files  
@@ -9,15 +9,15 @@
 > ---
 > 🟡 **OPTIONAL EXERCISE**
 >
-> This exercise is **not required** for the mandatory track. It is the infrastructure and deployment capstone — ideal if you have extra time after Exercise 15 or want to explore IaC and CI/CD automation with Copilot after the workshop.
+> This exercise is **not required** for the mandatory track. It is the infrastructure and deployment capstone — ideal if you have extra time after Exercise 014 or want to explore IaC and CI/CD automation with Copilot after the workshop.
 >
-> **Best after**: Exercise 15 &nbsp;|&nbsp; This is the final exercise in the workshop.
+**Best after**: Exercise 016 &nbsp;|&nbsp; This is the final exercise in the workshop.
 > ---
 
 
 ## Background
 
-The final phase of SDLC is deployment infrastructure. The **DevOps Agent** (`devops.agent.md`) you created in Exercise 01's setup is a specialized agent that reads the TSD's deployment architecture and generates production-ready IaC and CI/CD configurations.
+The final phase of SDLC is deployment infrastructure. The **DevOps Agent** (`devops.agent.md`) you created in Exercise 005's setup is a specialized agent that reads the TSD's deployment architecture and generates production-ready IaC and CI/CD configurations.
 
 ---
 

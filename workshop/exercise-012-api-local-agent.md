@@ -1,4 +1,4 @@
-# Exercise 09 — Build APIs with the Local Agent
+# Exercise 012 — Build APIs with the Local Agent
 
 | | |
 |---|---|
@@ -12,7 +12,7 @@
 
 The **Local Agent** (Copilot in Agent mode) reads your workspace files, creates and edits files, runs terminal commands, and iterates — all inside VS Code. Because your **copilot-instructions.md** is already active, every file the agent produces will follow your team's coding standards automatically.
 
-> **No database needed.** The API uses a JSON file store by default so it runs immediately on any machine. To swap in a real database later, see [Exercise 12 — Database & SQL](exercise-12-database-sql.md) — the repository layer is designed so that a single env var (`USE_DATABASE=true`) is the only change required.
+> **No database needed.** The API uses a JSON file store by default so it runs immediately on any machine. To swap in a real database later, see [Exercise 020 — Database & SQL](exercise-020-database-sql.md) — the repository layer is designed so that a single env var (`USE_DATABASE=true`) is the only change required.
 
 ---
 
@@ -48,7 +48,7 @@ structure for the ITMS REST API:
 Do NOT implement any business logic yet — scaffolding only.
 ```
 
-> When the agent pauses to ask about technology choices, answer based on your stack from Exercise 05.
+> When the agent pauses to ask about technology choices, answer based on your stack from Exercise 009.
 
 ---
 
@@ -289,10 +289,10 @@ Confirm:
 
 ## (Optional) Step 6 — Switch to a Real Database
 
-> Requires a running database. Complete [Exercise 12 — Database & SQL](exercise-12-database-sql.md) first, then return here.
+> Requires a running database. Complete [Exercise 020 — Database & SQL](exercise-020-database-sql.md) first, then return here.
 
 ```
-Exercise 12 is done; migrations are in db/migrations/.
+Exercise 020 is done; migrations are in db/migrations/.
 Update the repository layer so USE_DATABASE=true in .env routes reads/writes to
 the real database instead of JSON files.
 
@@ -316,9 +316,6 @@ Two things to notice:
 
 ---
 
-**Next**: [Exercise 13 — Unit & Functional Tests](exercise-13-testing.md)
+**Next**: [Exercise 013 — Design & Scaffold the UI](exercise-013-ui-design.md)
 
-> 🟡 **Optional exercises** — pick any before continuing to Exercise 13:
-> - [Exercise 10 — Background Agent](exercise-10-background-agent.md) — delegate a long task to run asynchronously while you keep working
-> - [Exercise 11 — Context Map Skill](exercise-11-context-map.md) — generate a codebase map that enriches all subsequent Copilot prompts
-> - [Exercise 12 — Database & SQL / PL/SQL](exercise-12-database-sql.md) — generate the full DB schema, migrations, and stored procedures
+

@@ -1,4 +1,4 @@
-# Exercise 14 — Security Review
+# Exercise 015 — Security Review
 
 **Duration**: 4 minutes  
 **Copilot Feature**: Security Prompt File  
@@ -104,4 +104,4 @@ Create a doc/security-review-report.md summarizing:
 
 ---
 
-**Next**: [Exercise 15 — Build & Debug](exercise-15-build-debug.md)
+**Next**: [Exercise 016 — Build & Debug](exercise-016-build-debug.md)
