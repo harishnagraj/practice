@@ -1,8 +1,8 @@
-# Exercise 002 — Chat Participants Workshop Demo
+# Exercise 02 — Chat Participants Workshop Demo
 
 **Duration**: 5 minutes  
 **Copilot Feature**: Copilot Chat participants ( `@vscode`, `@terminal`, `@github`)  
-**Goal**: Build on Exercise 001 by practicing requirement-focused prompts with chat participants, chat variables, and slash commands.
+**Goal**: Build on Exercise 01 by practicing requirement-focused prompts with chat participants, chat variables, and slash commands.
 
 ---
 
@@ -118,5 +118,5 @@ Explain a whole file without opening it:
 
 ---
 
-**Next**: [Exercise 003 — Prompt Engineering Workshop](exercise-003-prompt-engineering-and-agents.md)
+**Next**: [Exercise 03 — Prompt Engineering Workshop](exercise-03-prompt-engineering-and-agents.md)
 

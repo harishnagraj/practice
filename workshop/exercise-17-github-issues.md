@@ -1,4 +1,4 @@
-# Exercise 017 — Create GitHub Issues via MCP
+# Exercise 17 — Create GitHub Issues via MCP
 
 **Duration**: 5 minutes  
 **Copilot Feature**: GitHub MCP Server + Prompt File  
@@ -11,7 +11,7 @@
 >
 > This exercise is **not required** to complete the mandatory track. It requires an active GitHub repository and a Personal Access Token with `repo` and `issues` scopes. Complete it here if your environment is configured, or revisit it independently after the workshop.
 >
-> **Best after**: Exercise 011 &nbsp;|&nbsp; **Return to mandatory track**: [Exercise 012 — Build APIs with Local Agent](exercise-012-api-local-agent.md)
+> **Best after**: Exercise 11 &nbsp;|&nbsp; **Return to mandatory track**: [Exercise 12 — Build APIs with Local Agent](exercise-12-api-local-agent.md)
 > ---
 
 
@@ -119,4 +119,4 @@ called "ITMS Sprint 1". Set up three columns: To Do, In Progress, Done.
 
 ---
 
-**Return to Mandatory Track →**: [Exercise 012 — Build APIs with Local Agent](exercise-012-api-local-agent.md)
+**Return to Mandatory Track →**: [Exercise 12 — Build APIs with Local Agent](exercise-12-api-local-agent.md)

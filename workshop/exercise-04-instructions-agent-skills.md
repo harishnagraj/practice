@@ -1,4 +1,4 @@
-# Exercise 004 — Agents, Skills, Instructions, and Prompts
+# Exercise 04 — Agents, Skills, Instructions, and Prompts
 
 Building great experiences with GitHub Copilot starts with understanding the core primitives that shape how Copilot behaves in different contexts. This article clarifies what each artifact does, how it is packaged inside this repository, and when to use it.
 
@@ -102,6 +102,6 @@ By combining all four, teams can achieve:
 
 ---
 
-**Next**: [Exercise 005 — Setup & Create Custom Agents](exercise-005-setup-agents.md)
+**Next**: [Exercise 05 — Setup & Create Custom Agents](exercise-05-setup-agents.md)
 
 ---

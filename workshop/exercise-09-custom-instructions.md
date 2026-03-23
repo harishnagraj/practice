@@ -1,4 +1,4 @@
-# Exercise 009 — Create Custom Instructions for Your Language
+# Exercise 09 — Create Custom Instructions for Your Language
 
 **Duration**: 3 minutes  
 **Copilot Feature**: Workspace Instructions (`copilot-instructions.md`)  
@@ -89,4 +89,4 @@ Observe that Copilot:
 
 ---
 
-**Next**: [Exercise 010 — Plan Mode for Implementation](exercise-010-plan-mode.md)
+**Next**: [Exercise 10 — Plan Mode for Implementation](exercise-10-plan-mode.md)

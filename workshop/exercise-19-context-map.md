@@ -1,4 +1,4 @@
-# Exercise 019 — Create a Context Map Skill
+# Exercise 19 — Create a Context Map Skill
 
 **Duration**: 4 minutes  
 **Copilot Feature**: Skills (`SKILL.md`)  
@@ -11,7 +11,7 @@
 >
 > This exercise is **not required** to complete the mandatory track. The context map it produces gives Copilot richer codebase awareness, but Exercises 13–15 work without it. If you run this exercise, reference `context-map.md` in your prompts for Exercises 12 and 13.
 >
-> **Best after**: Exercise 012 &nbsp;|&nbsp; **Return to mandatory track**: [Exercise 016 — Unit & Functional Tests](exercise-014-testing.md)
+> **Best after**: Exercise 12 &nbsp;|&nbsp; **Return to mandatory track**: [Exercise 16 — Unit & Functional Tests](exercise-14-testing.md)
 > ---
 
 
@@ -115,6 +115,6 @@ This single addition significantly reduces hallucinations (Copilot inventing fil
 
 ---
 
-**Next optional**: [Exercise 020 — Database & SQL / PL/SQL](exercise-020-database-sql.md)
+**Next optional**: [Exercise 20 — Database & SQL / PL/SQL](exercise-20-database-sql.md)
 
-**Return to Mandatory Track →**: [Exercise 016 — Unit & Functional Tests](exercise-014-testing.md)
+**Return to Mandatory Track →**: [Exercise 16 — Unit & Functional Tests](exercise-14-testing.md)

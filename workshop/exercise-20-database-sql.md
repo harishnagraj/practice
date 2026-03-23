@@ -1,4 +1,4 @@
-# Exercise 020 — Database Design, SQL Scripts & PL/SQL
+# Exercise 20 — Database Design, SQL Scripts & PL/SQL
 
 **Duration**: 5 minutes  
 **Copilot Feature**: Local Agent + Instructions  
@@ -11,7 +11,7 @@
 >
 > This exercise is **not required** to complete the mandatory track. It generates the full SQL schema, migrations, and stored procedures. Complete it if database-layer code generation is relevant to your role, or revisit it after the workshop.
 >
-> **Best after**: Exercise 019 (or Exercise 012 if skipping Ex 019) &nbsp;|&nbsp; **Return to mandatory track**: [Exercise 016 — Unit & Functional Tests](exercise-014-testing.md)
+> **Best after**: Exercise 19 (or Exercise 12 if skipping Ex 19) &nbsp;|&nbsp; **Return to mandatory track**: [Exercise 16 — Unit & Functional Tests](exercise-14-testing.md)
 > ---
 
 
@@ -165,4 +165,4 @@ Check `db/` folder:
 
 ---
 
-**Return to Mandatory Track →**: [Exercise 016 — Unit & Functional Tests](exercise-014-testing.md)
+**Return to Mandatory Track →**: [Exercise 16 — Unit & Functional Tests](exercise-14-testing.md)

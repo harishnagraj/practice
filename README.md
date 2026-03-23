@@ -51,18 +51,18 @@ These exercises form the core SDLC journey. Each builds directly on the previous
 
 | # | Exercise | Copilot Feature | Duration |
 |---|----------|----------------|----------|
-| 005 | [Setup & Custom Agents](workshop/exercise-005-setup-agents.md) | Custom Agents (`.agent.md`) | 5 min |
-| 006 | [Generate BRD](workshop/exercise-006-brd.md) | BRD Custom Agent | 4 min |
-| 007 | [Generate TSD](workshop/exercise-007-tsd.md) | TSD Custom Agent | 4 min |
-| 008 | [Generate FRD](workshop/exercise-008-frd.md) | FRD Custom Agent | 4 min |
-| 009 | [Custom Instructions](workshop/exercise-009-custom-instructions.md) | `.instructions.md` | 3 min |
-| 010 | [Plan Mode – Implementation Plan](workshop/exercise-010-plan-mode.md) | Plan Mode | 4 min |
-| 011 | [Create Implementation Prompt File](workshop/exercise-011-implementation-prompt.md) | Prompt Files | 3 min |
-| 012 | [Build APIs with Local Agent](workshop/exercise-012-api-local-agent.md) | Local (Default) Agent | 5 min |
-| 013 | [Design & Scaffold the UI](workshop/exercise-013-ui-design.md) | Local Agent — UI Scaffolding | 5 min |
-| 014 | [Unit & Functional Tests](workshop/exercise-014-testing.md) | Local Agent + Prompt File | 5 min |
-| 015 | [Security Review](workshop/exercise-015-security.md) | Security Prompt File | 4 min |
-| 016 | [Build & Debug](workshop/exercise-016-build-debug.md) | Local Agent + Terminal | 5 min |
+| 05 | [Setup & Custom Agents](workshop/exercise-05-setup-agents.md) | Custom Agents (`.agent.md`) | 5 min |
+| 06 | [Generate BRD](workshop/exercise-06-brd.md) | BRD Custom Agent | 4 min |
+| 07 | [Generate TSD](workshop/exercise-07-tsd.md) | TSD Custom Agent | 4 min |
+| 08 | [Generate FRD](workshop/exercise-08-frd.md) | FRD Custom Agent | 4 min |
+| 09 | [Custom Instructions](workshop/exercise-09-custom-instructions.md) | `.instructions.md` | 3 min |
+| 10 | [Plan Mode – Implementation Plan](workshop/exercise-10-plan-mode.md) | Plan Mode | 4 min |
+| 11 | [Create Implementation Prompt File](workshop/exercise-11-implementation-prompt.md) | Prompt Files | 3 min |
+| 12 | [Build APIs with Local Agent](workshop/exercise-12-api-local-agent.md) | Local (Default) Agent | 5 min |
+| 13 | [Design & Scaffold the UI](workshop/exercise-13-ui-design.md) | Local Agent — UI Scaffolding | 5 min |
+| 14 | [Unit & Functional Tests](workshop/exercise-14-testing.md) | Local Agent + Prompt File | 5 min |
+| 15 | [Security Review](workshop/exercise-15-security.md) | Security Prompt File | 4 min |
+| 16 | [Build & Debug](workshop/exercise-16-build-debug.md) | Local Agent + Terminal | 5 min |
 
 > **Why these 12?** They cover every key Copilot feature — Custom Agents → Prompt Files → Plan Mode → Local Agent → Testing → Security → UI Scaffolding — mirroring a real end-to-end SDLC from requirements to a running, full-stack application.
 
@@ -74,14 +74,14 @@ These exercises are self-contained. No mandatory exercise depends on them. Compl
 
 | # | Exercise | Copilot Feature | Duration | Best After |
 |---|----------|----------------|----------|------------|
-| 017 | [Create GitHub Issues via MCP](workshop/exercise-017-github-issues.md) | GitHub MCP + Prompt File | 5 min | Ex 011 |
-| 018 | [Background Agent Task](workshop/exercise-018-background-agent.md) | Background Agent | 3 min | Ex 012 |
-| 019 | [Context Map Skill](workshop/exercise-019-context-map.md) | Skills (`SKILL.md`) | 4 min | Ex 012 |
-| 020 | [Database & SQL / PL/SQL](workshop/exercise-020-database-sql.md) | Local Agent + Instructions | 5 min | Ex 019 |
-| 021 | [IaC & CI/CD](workshop/exercise-021-iac-cicd.md) | Custom Agent + Prompt File | 5 min | Ex 016 |
+| 17 | [Create GitHub Issues via MCP](workshop/exercise-17-github-issues.md) | GitHub MCP + Prompt File | 5 min | Ex 11 |
+| 18 | [Background Agent Task](workshop/exercise-18-background-agent.md) | Background Agent | 3 min | Ex 12 |
+| 19 | [Context Map Skill](workshop/exercise-19-context-map.md) | Skills (`SKILL.md`) | 4 min | Ex 12 |
+| 20 | [Database & SQL / PL/SQL](workshop/exercise-20-database-sql.md) | Local Agent + Instructions | 5 min | Ex 19 |
+| 21 | [IaC & CI/CD](workshop/exercise-21-iac-cicd.md) | Custom Agent + Prompt File | 5 min | Ex 16 |
 
-> **Note on Ex 017**: Requires a GitHub repository and a Personal Access Token with `repo` and `issues` scopes. Skip if GitHub MCP is not pre-configured in your environment.
-> **Note on Ex 020**: References the context map from Ex 019. If you skip Ex 019, remove the `#context-map.md` reference from the prompts before sending.
+> **Note on Ex 17**: Requires a GitHub repository and a Personal Access Token with `repo` and `issues` scopes. Skip if GitHub MCP is not pre-configured in your environment.
+> **Note on Ex 20**: References the context map from Ex 19. If you skip Ex 19, remove the `#context-map.md` reference from the prompts before sending.
 
 ---
 > The workshop has been tested with the following AI models on GitHub Copilot: `Claude Sonnet 4.6`,`GPT-5.3-codex`. Results may vary with different models. If you encounter issues, try switching to one of these models in your Copilot settings.
@@ -94,26 +94,26 @@ These exercises are self-contained. No mandatory exercise depends on them. Compl
 SDLC2/
 ├── req.md                          ← Starting requirement (provided)
 ├── doc/
-│   ├── brd.md                      ← Generated in Exercise 006
-│   ├── tsd.md                      ← Generated in Exercise 007
-│   └── frd.md                      ← Generated in Exercise 008
+│   ├── brd.md                      ← Generated in Exercise 06
+│   ├── tsd.md                      ← Generated in Exercise 07
+│   └── frd.md                      ← Generated in Exercise 08
 ├── .github/
-│   ├── copilot-instructions.md     ← Created in Exercise 009
+│   ├── copilot-instructions.md     ← Created in Exercise 09
 │   ├── agents/
-│   │   ├── brd.agent.md            ← Created in Exercise 005
-│   │   ├── tsd.agent.md            ← Created in Exercise 005
-│   │   ├── frd.agent.md            ← Created in Exercise 005
-│   │   └── devops.agent.md         ← Created in Exercise 021
+│   │   ├── brd.agent.md            ← Created in Exercise 05
+│   │   ├── tsd.agent.md            ← Created in Exercise 05
+│   │   ├── frd.agent.md            ← Created in Exercise 05
+│   │   └── devops.agent.md         ← Created in Exercise 21
 │   └── prompts/
-    ├── implementation-plan.prompt.md  ← Created in Exercise 011
-        ├── github-issues.prompt.md        ← Created in Exercise 017
-        └── security-review.prompt.md      ← Created in Exercise 015
-├── .github/skills/context-map/     ← Created in Exercise 019
-├── src/                            ← API code created in Exercise 012+
-├── ui/                             ← Frontend scaffolded in Exercise 013
-├── tests/                          ← Tests created in Exercise 014
-├── db/                             ← SQL scripts created in Exercise 020
-└── infra/                          ← IaC scripts created in Exercise 021
+    ├── implementation-plan.prompt.md  ← Created in Exercise 11
+        ├── github-issues.prompt.md        ← Created in Exercise 17
+        └── security-review.prompt.md      ← Created in Exercise 15
+├── .github/skills/context-map/     ← Created in Exercise 19
+├── src/                            ← API code created in Exercise 12+
+├── ui/                             ← Frontend scaffolded in Exercise 13
+├── tests/                          ← Tests created in Exercise 14
+├── db/                             ← SQL scripts created in Exercise 20
+└── infra/                          ← IaC scripts created in Exercise 21
 ```
 
 ---
@@ -136,14 +136,11 @@ SDLC2/
 
 ## Getting Started
 
-1. Clone the repository:
-   ```
-   git clone https://github.com/CanarysAutomations/E2E-AI-SDLC-3Hour-Workshop.git
-   ```
-2. Open the cloned repository in VS Code
-3. Ensure **GitHub Copilot Chat** extension is installed and signed in.
-4. Open the Copilot Chat panel (`Ctrl+Alt+I`)
-5. Start with [Exercise 001](workshop/exercise-001-installing-github-copilot.md)
+1. Click **"Use this template"** → **"Create a new repository"**
+2. Set the owner to your GitHub account, enter a repository name (e.g. `itms-workshop`), and click **"Create repository"**
+3. Create a folder and clone your new repository
+4. Open the cloned repository in VS Code
+5. Start with [Exercise 01](workshop/exercise-01-installing-github-copilot.md)
 
 ---
 

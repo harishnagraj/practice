@@ -1,4 +1,4 @@
-# Exercise 005 — Setup & Create Custom Agents
+# Exercise 05 — Setup & Create Custom Agents
 
 **Duration**: 5 minutes  
 **Copilot Feature**: Custom Agents (`.agent.md`)  
@@ -342,4 +342,4 @@ In VS Code:
 
 ---
 
-**Next**: [Exercise 006 — Generate BRD](exercise-006-brd.md)
+**Next**: [Exercise 06 — Generate BRD](exercise-06-brd.md)

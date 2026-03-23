@@ -1,4 +1,4 @@
-# Exercise 003 — Prompt Engineering Workshop
+# Exercise 03 — Prompt Engineering Workshop
 
 **Duration**: 5 minutes | **Goal**: Learn the four pillars of strong prompts.
 
@@ -115,6 +115,6 @@ Output: markdown table, columns: Feature | REST | GraphQL | Best for. Keep 2-3 w
 
 ---
 
-**Next**: [Exercise 004 — Agents, Skills, Instructions, and Prompts](exercise-004-instructions-agent-skills.md)
+**Next**: [Exercise 04 — Agents, Skills, Instructions, and Prompts](exercise-04-instructions-agent-skills.md)
 
 

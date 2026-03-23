@@ -1,4 +1,4 @@
-# Exercise 014 — Write Unit & Functional Tests
+# Exercise 14 — Write Unit & Functional Tests
 
 **Duration**: 5 minutes  
 **Copilot Feature**: Local Agent + Prompt Files  
@@ -16,7 +16,7 @@ Tests are where the FRD's acceptance criteria become code. Each **Given/When/The
 
 Send this prompt in Copilot Chat (Agent mode):
 
-> **Note**: Adjust the prompt based on your tech stack (Node.js, Python, Java). And if you have skipped Exercise 019, make sure to update the prompt by removing the context map references `.github/skills/context-map/context-map.md`.
+> **Note**: Adjust the prompt based on your tech stack (Node.js, Python, Java). And if you have skipped Exercise 19, make sure to update the prompt by removing the context map references `.github/skills/context-map/context-map.md`.
 
 ```
 Reference the context map at .github/skills/context-map/context-map.md and .github/copilot-instructions.md.
@@ -119,7 +119,7 @@ Each integration test should reset the in-memory JSON store to fixture state bef
 
 ## Step 4 — Run Tests and Check Coverage
 
-> **(Optional) Database stored procedure tests**: If you have completed [Exercise 020](exercise-020-database-sql.md) and are running a real database, ask Copilot to also generate tests in `tests/unit/database/` for the `update_task_status()`, `add_task_dependency()`, and `resolve_task_dependency()` PL/pgSQL functions.
+> **(Optional) Database stored procedure tests**: If you have completed [Exercise 20](exercise-20-database-sql.md) and are running a real database, ask Copilot to also generate tests in `tests/unit/database/` for the `update_task_status()`, `add_task_dependency()`, and `resolve_task_dependency()` PL/pgSQL functions.
 
 Send this prompt:
 
@@ -147,4 +147,4 @@ Identify any files in src/ that have less than 80% test coverage and list them.
 
 ---
 
-**Next**: [Exercise 015 — Security Review](exercise-015-security.md)
+**Next**: [Exercise 15 — Security Review](exercise-15-security.md)

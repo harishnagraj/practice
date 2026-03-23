@@ -1,4 +1,4 @@
-# Exercise 006 — Generate the Business Requirements Document
+# Exercise 06 — Generate the Business Requirements Document
 
 **Duration**: 4 minutes  
 **Copilot Feature**: BRD Custom Agent  
@@ -68,4 +68,4 @@ Once Copilot finishes, open `doc/brd.md`. Check:
 
 ---
 
-**Next**: [Exercise 007 — Generate TSD](exercise-007-tsd.md)
+**Next**: [Exercise 07 — Generate TSD](exercise-07-tsd.md)
