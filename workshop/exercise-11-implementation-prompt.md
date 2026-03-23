@@ -53,8 +53,6 @@ Now create **your own** version tailored to your chosen tech stack. In Copilot C
 
 Use ```/create-prompt``` with name ```itms-implementation-plan``` and paste the following content:
 ```
-Create a prompt file at #itms-implementation-plan.prompt.md
-
 This prompt is specifically for the Intelligent Task Management System (ITMS) project.
 When invoked, it should:
 1. Read #frd.md and #tsd.md
