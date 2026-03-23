@@ -51,6 +51,10 @@ These exercises form the core SDLC journey. Each builds directly on the previous
 
 | # | Exercise | Copilot Feature | Duration |
 |---|----------|----------------|----------|
+| 01 | [Installing GitHub Copilot](workshop/exercise-01-installing-github-copilot.md) | GitHub Copilot Setup & Chat Participants Overview | 5 min |
+| 02 | [Chat Participants](workshop/exercise-02-chat-participants.md) | Copilot Chat Participants (`@vscode`, `@terminal`, `@github`) | 5 min |
+| 03 | [Prompt Engineering](workshop/exercise-03-prompt-engineering-and-agents.md) | Prompt Engineering — Four Pillars | 5 min |
+| 04 | [Agents, Skills, Instructions & Prompts](workshop/exercise-04-instructions-agent-skills.md) | Agents, Skills, Instructions, Prompt Files | 5 min |
 | 05 | [Setup & Custom Agents](workshop/exercise-05-setup-agents.md) | Custom Agents (`.agent.md`) | 5 min |
 | 06 | [Generate BRD](workshop/exercise-06-brd.md) | BRD Custom Agent | 4 min |
 | 07 | [Generate TSD](workshop/exercise-07-tsd.md) | TSD Custom Agent | 4 min |
