@@ -72,7 +72,7 @@ This mini activity is designed for a fresh setup, even if you have no project fi
 1. Open Copilot Chat (`Ctrl+Alt+I` / `Cmd+Option+I`).
 2. Try `@vscode` with this prompt:
    `@vscode How do I split the editor into two side-by-side panes?`
-3. Open the terminal and run a simple command:
+3. Open the terminal(`Ctrl+~`) and run a simple command:
    - Windows: `get-Date`
    - macOS/Linux: `date`
 4. Ask `@terminal`:
