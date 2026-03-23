@@ -130,6 +130,22 @@ Identify any files in src/ that have less than 80% test coverage and list them.
 
 ---
 
+## Step 5 — Generate Functional Tests with Selenium WebDriver
+
+Send this prompt in Copilot Chat (Agent mode):
+```
+Read #frd.md and generate functional test cases for the ITMS application using Selenium WebDriver.
+
+Requirements:
+Use Page Object Model: create a TaskPage class in tests/functional/pages/<file name>
+Use WebDriverWait + expected_conditions — no time.sleep()
+Each test must have # Arrange / # Act / # Assert comments
+```
+
+**Note**: This step uses Selenium WebDriver to generate functional tests via Copilot Agent mode.
+> If you have the **Playwright MCP** or any other browser automation MCP configured in your VS Code MCP settings, you can send the same prompt and Copilot will use that MCP to interact with the live application, discover real selectors, and generate tests automatically.
+
+
 ## Verify
 
 - [ ] Unit tests exist for `TaskService` with at least 8 test cases
@@ -138,6 +154,7 @@ Identify any files in src/ that have less than 80% test coverage and list them.
 - [ ] Each test follows Arrange/Act/Assert structure
 - [ ] Coverage report is generated
 - [ ] No test requires a running database or live server to pass
+- [ ] Functional test cases generated for the ITMS application.
 
 ---
 
